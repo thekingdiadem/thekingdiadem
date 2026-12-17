@@ -1,18 +1,14 @@
-## Hi there 👋
+## KING DIADEM (คิงไดอาเด็ม)
 
-<!--
-**thekingdiadem/thekingdiadem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **[KING DIADEM](https://github.com/thekingdiadem/King-Diadem)**, a decision-governance system designed to detect when a situation is quietly collapsing toward zero usable choices and intervene before the path becomes irreversible.
 
-Here are some ideas to get you started:
+It is not a generic chatbot. It is a practical decision layer for real-world risk, crisis, survival, business and governance situations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**KING DIADEM** คือระบบช่วยคิดเวลาตัดสินใจยาก เล่าเรื่องที่ค้างใจ แล้ว LYLA ช่วยหาทางเลือกที่ยังเหลืออยู่ และบอกความเสี่ยงก่อนตัดสินใจ ระบบไม่ตัดสินใจแทนคน คุณเป็นคนตัดสินใจเสมอ
+
+- Live: [king-diadem.onrender.com](https://king-diadem.onrender.com)
+- Code: [github.com/thekingdiadem/King-Diadem](https://github.com/thekingdiadem/King-Diadem)
+- Instagram: [@thekingdiadem](https://www.instagram.com/thekingdiadem)
+- Hire me: [Fastwork](https://fastwork.co/byob/CtqOnVfzC7)
 
 [![thekingdiadem's GitHub achievements](https://gitshine.com/card/thekingdiadem?layout=achievements)](https://gitshine.com/achievements/thekingdiadem)
